@@ -1,0 +1,2450 @@
+{
+  "methods": {
+    "linear_probe": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.6875,
+        "macro_f1": 0.6838709677419355,
+        "f1_negative": 0.717741935483871,
+        "f1_positive": 0.65,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            89,
+            23,
+            0
+          ],
+          [
+            47,
+            65,
+            0
+          ]
+        ],
+        "nll": 0.6048409830457866,
+        "brier": 0.4148464853775443
+      },
+      "costs": {
+        "trainable_params": 1538,
+        "total_params": 124441346,
+        "trainable_state_bytes": 6152,
+        "peak_train_allocated_mb": 685.6123046875,
+        "train_seconds": 31.278850509999756,
+        "latency_s_batch16": 0.18174937099956878
+      }
+    },
+    "full": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8303571428571429,
+        "macro_f1": 0.8303571428571429,
+        "f1_negative": 0.8303571428571429,
+        "f1_positive": 0.8303571428571429,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            93,
+            19,
+            0
+          ],
+          [
+            19,
+            93,
+            0
+          ]
+        ],
+        "nll": 0.3749724641986573,
+        "brier": 0.23799882076538784
+      },
+      "costs": {
+        "trainable_params": 124441346,
+        "total_params": 124441346,
+        "trainable_state_bytes": 497765384,
+        "peak_train_allocated_mb": 2672.40869140625,
+        "train_seconds": 91.66649235500051,
+        "latency_s_batch16": 0.18106921599974157
+      }
+    },
+    "soft_prompt": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.7098214285714286,
+        "macro_f1": 0.7098156452416542,
+        "f1_negative": 0.7085201793721974,
+        "f1_positive": 0.7111111111111111,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            79,
+            33,
+            0
+          ],
+          [
+            32,
+            80,
+            0
+          ]
+        ],
+        "nll": 0.6149768920190064,
+        "brier": 0.4101547781134164
+      },
+      "costs": {
+        "trainable_params": 13826,
+        "total_params": 124453634,
+        "trainable_state_bytes": 55304,
+        "peak_train_allocated_mb": 4120.39697265625,
+        "train_seconds": 68.20173839900212,
+        "latency_s_batch16": 0.20836478199998965,
+        "extra_positions": 16
+      }
+    },
+    "adapter": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8392857142857143,
+        "macro_f1": 0.8392729012198039,
+        "f1_negative": 0.8407079646017699,
+        "f1_positive": 0.8378378378378378,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            95,
+            17,
+            0
+          ],
+          [
+            19,
+            93,
+            0
+          ]
+        ],
+        "nll": 0.3732940121955822,
+        "brier": 0.23377573707463922
+      },
+      "costs": {
+        "trainable_params": 305858,
+        "total_params": 124745666,
+        "trainable_state_bytes": 1223432,
+        "peak_train_allocated_mb": 4038.28125,
+        "train_seconds": 62.26188179700284,
+        "latency_s_batch16": 0.1862740369997482
+      }
+    },
+    "lora": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8526785714285714,
+        "macro_f1": 0.8526521418462336,
+        "f1_negative": 0.8506787330316742,
+        "f1_positive": 0.8546255506607929,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            94,
+            18,
+            0
+          ],
+          [
+            15,
+            97,
+            0
+          ]
+        ],
+        "nll": 0.36503089905816904,
+        "brier": 0.22138158983140951
+      },
+      "costs": {
+        "trainable_params": 296450,
+        "total_params": 124736258,
+        "trainable_state_bytes": 1185800,
+        "peak_train_allocated_mb": 4079.10205078125,
+        "train_seconds": 65.25633862500263,
+        "latency_s_batch16": 0.1883045139998103,
+        "latency_merged_s_batch16": 0.18067706300007558,
+        "latency_unmerged_s_batch16": 0.18491629000072862
+      }
+    },
+    "lorma": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.7901785714285714,
+        "macro_f1": 0.7892334487798043,
+        "f1_negative": 0.803347280334728,
+        "f1_positive": 0.7751196172248804,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            96,
+            16,
+            0
+          ],
+          [
+            31,
+            81,
+            0
+          ]
+        ],
+        "nll": 0.4752220841488016,
+        "brier": 0.31164984469788276
+      },
+      "costs": {
+        "trainable_params": 443906,
+        "total_params": 124883714,
+        "trainable_state_bytes": 1775624,
+        "peak_train_allocated_mb": 4127.35986328125,
+        "train_seconds": 67.74749042899839,
+        "latency_s_batch16": 0.1944195039995975
+      }
+    }
+  },
+  "checks": {
+    "soft_prompt": {
+      "method": "soft_prompt",
+      "step0_max_abs_diff": 0.7025899887084961,
+      "step0_equals_frozen": false,
+      "frozen_params_have_no_grad": true,
+      "head_grad_nonzero": true,
+      "peft_grad_nonzero": true,
+      "frozen_unchanged_after_step": true,
+      "peft_params_counted": 12288,
+      "head_params_counted": 1538,
+      "sequence_length": 144,
+      "length_is_m_plus_T": true,
+      "positions_within_1024": true,
+      "peft_params_hand": 12288,
+      "params_match": true
+    },
+    "adapter": {
+      "method": "adapter",
+      "step0_max_abs_diff": 0.0,
+      "step0_equals_frozen": true,
+      "frozen_params_have_no_grad": true,
+      "head_grad_nonzero": true,
+      "peft_grad_nonzero": true,
+      "frozen_unchanged_after_step": true,
+      "peft_params_counted": 304320,
+      "head_params_counted": 1538,
+      "peft_params_hand": 304320,
+      "params_match": true
+    },
+    "lora": {
+      "method": "lora",
+      "step0_max_abs_diff": 0.0,
+      "step0_equals_frozen": true,
+      "frozen_params_have_no_grad": true,
+      "head_grad_nonzero": true,
+      "peft_grad_nonzero": true,
+      "frozen_unchanged_after_step": true,
+      "peft_params_counted": 294912,
+      "head_params_counted": 1538,
+      "merge_max_abs_diff": 1.71661376953125e-05,
+      "merge_twice_identical": true,
+      "base_untouched_by_merge": true,
+      "peft_params_hand": 294912,
+      "params_match": true
+    },
+    "lorma": {
+      "method": "lorma",
+      "step0_max_abs_diff": 3.337860107421875e-06,
+      "step0_equals_frozen": true,
+      "frozen_params_have_no_grad": true,
+      "head_grad_nonzero": true,
+      "peft_grad_nonzero": true,
+      "frozen_unchanged_after_step": true,
+      "peft_params_counted": 442368,
+      "head_params_counted": 1538,
+      "peft_params_hand": 442368,
+      "params_match": true
+    }
+  },
+  "lorma_checks": {
+    "required": {
+      "max_abs_diff_dense_vs_reordered": 8.881784197001252e-14,
+      "init_max_abs_diff_reordered": 0.0,
+      "init_max_abs_diff_dense": 0.0,
+      "variant": {
+        "name": "LoRMA_plus",
+        "equation": "W' = (s*B A + I) W0 with s=2 (alpha/r, alpha=2r); B [d_out, r], A [r, d_out]; output-side multiplication, rank inflation by the added identity",
+        "paper_version": "arXiv:2506.07621 (LoRMA_plus as described in the assignment text; check the section number against your copy of the paper)",
+        "scale": 2.0
+      },
+      "rank_B": 3,
+      "rank_A": 3,
+      "rank_naive_product_BA": 3,
+      "rank_inflated_multiplier": 16,
+      "rank_adapted_weight": 12,
+      "rank_update_W_prime_minus_W": 3,
+      "rank_frozen_weight": 12,
+      "lorma_factor_params": 96,
+      "lorma_hand_params": 96,
+      "additive_lora_params_same_weight": 84
+    },
+    "swapped": {
+      "A_is_zero_at_init": true,
+      "B_is_nonzero_at_init": true,
+      "max_abs_diff_dense_vs_reordered_at_init": 1.4210854715202004e-14,
+      "max_abs_diff_dense_vs_reordered_random": 5.684341886080802e-14,
+      "init_max_abs_diff_reordered": 0.0,
+      "init_max_abs_diff_dense": 0.0,
+      "step0_grad_B_max": 0.0,
+      "step0_grad_A_max": 55.517563939057084,
+      "grad_pattern_ok": true,
+      "rank_adapted_at_init": 12,
+      "rank_adapted_random_factors": 12,
+      "rank_frozen_weight": 12
+    }
+  },
+  "reload_check": {
+    "review_ids": [
+      "imdb-3677afba46df9fdcfbc6100d88deb74d27960951f879eabeb2fa5568f2a76012",
+      "imdb-fca2d8709b6bbbc71c4a8dcb93d488441c56f9e305761ee9f28fe529a0bbcc11",
+      "imdb-790b65c68888733670372063135992adc25a8cea649c15501a508e01a958febb"
+    ],
+    "texts": [
+      "An uptight voyeur who wants to commit suicide encounters a free spirited bad-seed who has 5 weeks to live and then they're off to discover America. Get the idea? There's not an original moment in this whole movie.",
+      "Eight academy nominations? It's beyond belief. I can only think it was a very bad year - even by Hollywood standards. With Huston as director and Jack Nicholson and Kathleen Turner as leads I probably would have swallowed the bait and watched this anyway, but the Oscar nominations really sold it to me, and I feel distinctly cheated as a result.<br /><br />So it's a black comedy is it? Can anyone tell me where the humour is in Prizzi's Honor? It's certainly tasteless (the shooting in the head of a policeman's wife is but another supposedly comic interlude in this intended farce about mafia life) but with the exception of a joke about 'your favourite Mexican cigars' (which I imagine is an old joke for Americans who have been officially forbidden from buying anything Cuban for the last 50 years) I failed to spot anything of a comic nature - and I did try. There is a lot of Mafia clich\u00e9 but clich\u00e9 doesn't constitute humour in my book.<br /><br />Is it a romantic comedy of sorts? Never. The characters and their relationships are so completely incredible and shallow that they are on a par with Ben Afleck and Jennifer Lopez in Gigli.<br /><br />Is it a cleverly devised parody about the Mafia? Not in a million years. The plot is just pointlessly absurd rather than comically absurd, and it usually just has the feel of a really bad (and cheap) Mafia movie. It feels more like a homage than a parody.<br /><br />With one-dimensional characters and little in the way of humour written for them, the actors are left doing dodgy accents and pulling faces. Well it isn't enough; even when the face is being pulled by that master of the comic facial expression, Jack Nicholson (repleat with puffed up top lip ... now is that meant to be a parody of Brando's padded jowls in The Godfather?... Oh! Who cares?... all I know is, it isn't funny).<br /><br />Throw in some slow, plodding direction (this film drags on for 2 hours), some hopelessly daft and clich\u00e9d dialogue such as; \"You remember the Camora? Well we're far bigger, we'll track you down wherever you go\", and clich\u00e9d mannerisms and you'll be reaching for that fast forward button before you can say \"capiche?\". Prizzi's Honor is far from being Huston's \"masterpiece\" and is rather a very poor last work. It's definitely one work in the great director's canon that should be given a concrete overcoat and tossed into the Hudson River.",
+      "Terrible film made on a budget of about $9.99. Very obvious miniature sets used, poor acting and an awful storyline concerning aliens who use discarded meat from a butcher shop as fuel for their spaceship. The film contains some blood (not enough to disturb) and a character with an eggbeater replacing one of his hands. (Yes you read that correctly.)<br /><br />One saving grace was a song performed at the \"talent show\" (how's that for irony?) by a punk/new wave band that I think was called \"I'm A Heat Seeking Missile\". Other than that, this is not worth your time, not even on a \"so bad it's good\" level. Watch if you are into cheesy alien films, but anyone else should steer clear. <br /><br />Rating: 1 out of 10"
+    ],
+    "probs": {
+      "soft_prompt": [
+        [
+          0.8128673434257507,
+          0.18713268637657166
+        ],
+        [
+          0.7799928784370422,
+          0.22000709176063538
+        ],
+        [
+          0.9241418242454529,
+          0.07585818320512772
+        ]
+      ],
+      "adapter": [
+        [
+          0.9343951344490051,
+          0.06560483574867249
+        ],
+        [
+          0.9603611826896667,
+          0.03963883966207504
+        ],
+        [
+          0.983198344707489,
+          0.016801614314317703
+        ]
+      ],
+      "lora": [
+        [
+          0.7185943722724915,
+          0.28140559792518616
+        ],
+        [
+          0.9860308170318604,
+          0.01396915502846241
+        ],
+        [
+          0.8791467547416687,
+          0.1208532303571701
+        ]
+      ],
+      "lorma": [
+        [
+          0.793105959892273,
+          0.20689405500888824
+        ],
+        [
+          0.7431679368019104,
+          0.25683197379112244
+        ],
+        [
+          0.9219217896461487,
+          0.07807816565036774
+        ]
+      ]
+    }
+  },
+  "variants": {
+    "soft_prompt|vocab|m16": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.7098214285714286,
+        "macro_f1": 0.7098156452416542,
+        "f1_negative": 0.7085201793721974,
+        "f1_positive": 0.7111111111111111,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            79,
+            33,
+            0
+          ],
+          [
+            32,
+            80,
+            0
+          ]
+        ],
+        "nll": 0.6149768920190064,
+        "brier": 0.4101547781134164
+      },
+      "costs": {
+        "trainable_params": 13826,
+        "total_params": 124453634,
+        "trainable_state_bytes": 55304,
+        "peak_train_allocated_mb": 4120.39697265625,
+        "train_seconds": 68.20173839900212,
+        "latency_s_batch16": 0.20836478199998965,
+        "best_update": 150,
+        "best_val_macro_f1": 0.6964285714285714,
+        "lr": 0.005,
+        "hand_derived_params": 13826,
+        "params_match": true
+      },
+      "trainable_params": 13826,
+      "peft_params": 12288,
+      "mechanism": null
+    },
+    "soft_prompt|random|m16": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.7053571428571429,
+        "macro_f1": 0.7047687514977234,
+        "f1_negative": 0.717948717948718,
+        "f1_positive": 0.6915887850467289,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            84,
+            28,
+            0
+          ],
+          [
+            38,
+            74,
+            0
+          ]
+        ],
+        "nll": 0.6071313141669276,
+        "brier": 0.40264962144151334
+      },
+      "costs": {
+        "trainable_params": 13826,
+        "total_params": 124453634,
+        "trainable_state_bytes": 55304,
+        "peak_train_allocated_mb": 4120.4052734375,
+        "train_seconds": 68.09949816099925,
+        "latency_s_batch16": 0.20867371200029083,
+        "best_update": 150,
+        "best_val_macro_f1": 0.7584471603163192,
+        "lr": 0.005,
+        "hand_derived_params": 13826,
+        "params_match": true
+      },
+      "trainable_params": 13826,
+      "peft_params": 12288,
+      "mechanism": {
+        "method": "soft_prompt",
+        "step0_max_abs_diff": 0.8819537162780762,
+        "step0_equals_frozen": false,
+        "frozen_params_have_no_grad": true,
+        "head_grad_nonzero": true,
+        "peft_grad_nonzero": true,
+        "frozen_unchanged_after_step": true,
+        "peft_params_counted": 12288,
+        "head_params_counted": 1538,
+        "sequence_length": 144,
+        "length_is_m_plus_T": true,
+        "positions_within_1024": true,
+        "peft_params_hand": 12288,
+        "params_match": true
+      }
+    },
+    "soft_prompt|class_label|m16": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.6875,
+        "macro_f1": 0.6875,
+        "f1_negative": 0.6875,
+        "f1_positive": 0.6875,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            77,
+            35,
+            0
+          ],
+          [
+            35,
+            77,
+            0
+          ]
+        ],
+        "nll": 0.6357489401145202,
+        "brier": 0.4203226793267382
+      },
+      "costs": {
+        "trainable_params": 13826,
+        "total_params": 124453634,
+        "trainable_state_bytes": 55304,
+        "peak_train_allocated_mb": 4120.4052734375,
+        "train_seconds": 68.12194292499998,
+        "latency_s_batch16": 0.20757225899978948,
+        "best_update": 75,
+        "best_val_macro_f1": 0.7321428571428571,
+        "lr": 0.005,
+        "hand_derived_params": 13826,
+        "params_match": true
+      },
+      "trainable_params": 13826,
+      "peft_params": 12288,
+      "mechanism": {
+        "method": "soft_prompt",
+        "step0_max_abs_diff": 0.2563345432281494,
+        "step0_equals_frozen": false,
+        "frozen_params_have_no_grad": true,
+        "head_grad_nonzero": true,
+        "peft_grad_nonzero": true,
+        "frozen_unchanged_after_step": true,
+        "peft_params_counted": 12288,
+        "head_params_counted": 1538,
+        "sequence_length": 144,
+        "length_is_m_plus_T": true,
+        "positions_within_1024": true,
+        "peft_params_hand": 12288,
+        "params_match": true
+      }
+    },
+    "soft_prompt|vocab|m8": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.6919642857142857,
+        "macro_f1": 0.6880789489616759,
+        "f1_negative": 0.7228915662650602,
+        "f1_positive": 0.6532663316582915,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            90,
+            22,
+            0
+          ],
+          [
+            47,
+            65,
+            0
+          ]
+        ],
+        "nll": 0.6382848485987692,
+        "brier": 0.4197056069719531
+      },
+      "costs": {
+        "trainable_params": 7682,
+        "total_params": 124447490,
+        "trainable_state_bytes": 30728,
+        "peak_train_allocated_mb": 4095.58056640625,
+        "train_seconds": 65.92159012700222,
+        "latency_s_batch16": 0.19675829800007705,
+        "best_update": 100,
+        "best_val_macro_f1": 0.7385494647025679,
+        "lr": 0.005,
+        "hand_derived_params": 7682,
+        "params_match": true
+      },
+      "trainable_params": 7682,
+      "peft_params": 6144,
+      "mechanism": {
+        "method": "soft_prompt",
+        "step0_max_abs_diff": 0.6051263809204102,
+        "step0_equals_frozen": false,
+        "frozen_params_have_no_grad": true,
+        "head_grad_nonzero": true,
+        "peft_grad_nonzero": true,
+        "frozen_unchanged_after_step": true,
+        "peft_params_counted": 6144,
+        "head_params_counted": 1538,
+        "sequence_length": 136,
+        "length_is_m_plus_T": true,
+        "positions_within_1024": true,
+        "peft_params_hand": 6144,
+        "params_match": true
+      }
+    },
+    "soft_prompt|vocab|m32": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.7276785714285714,
+        "macro_f1": 0.7247769250911436,
+        "f1_negative": 0.7530364372469636,
+        "f1_positive": 0.6965174129353234,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            93,
+            19,
+            0
+          ],
+          [
+            42,
+            70,
+            0
+          ]
+        ],
+        "nll": 0.5899766291732303,
+        "brier": 0.3882364035604237
+      },
+      "costs": {
+        "trainable_params": 26114,
+        "total_params": 124465922,
+        "trainable_state_bytes": 104456,
+        "peak_train_allocated_mb": 4177.31494140625,
+        "train_seconds": 74.52724622400456,
+        "latency_s_batch16": 0.232542740000099,
+        "best_update": 125,
+        "best_val_macro_f1": 0.7290322580645161,
+        "lr": 0.005,
+        "hand_derived_params": 26114,
+        "params_match": true
+      },
+      "trainable_params": 26114,
+      "peft_params": 24576,
+      "mechanism": {
+        "method": "soft_prompt",
+        "step0_max_abs_diff": 0.5226564407348633,
+        "step0_equals_frozen": false,
+        "frozen_params_have_no_grad": true,
+        "head_grad_nonzero": true,
+        "peft_grad_nonzero": true,
+        "frozen_unchanged_after_step": true,
+        "peft_params_counted": 24576,
+        "head_params_counted": 1538,
+        "sequence_length": 160,
+        "length_is_m_plus_T": true,
+        "positions_within_1024": true,
+        "peft_params_hand": 24576,
+        "params_match": true
+      }
+    },
+    "adapter|sigma1e-7": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8214285714285714,
+        "macro_f1": 0.8213716108452951,
+        "f1_negative": 0.8181818181818182,
+        "f1_positive": 0.8245614035087719,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            90,
+            22,
+            0
+          ],
+          [
+            18,
+            94,
+            0
+          ]
+        ],
+        "nll": 0.39279335586896763,
+        "brier": 0.2435756611707374
+      },
+      "costs": {
+        "trainable_params": 305858,
+        "total_params": 124745666,
+        "trainable_state_bytes": 1223432,
+        "peak_train_allocated_mb": 4038.28125,
+        "train_seconds": 62.24785988900112,
+        "latency_s_batch16": 0.18642306599986114,
+        "best_update": 125,
+        "best_val_macro_f1": 0.8660607510165033,
+        "lr": 0.001,
+        "hand_derived_params": 305858,
+        "params_match": true
+      },
+      "trainable_params": 305858,
+      "peft_params": 304320,
+      "mechanism": null,
+      "step0_max_abs_logit_diff": 1.9073486328125e-06
+    },
+    "adapter|sigma1e-5": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8392857142857143,
+        "macro_f1": 0.8391703230953331,
+        "f1_negative": 0.8348623853211009,
+        "f1_positive": 0.8434782608695652,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            91,
+            21,
+            0
+          ],
+          [
+            15,
+            97,
+            0
+          ]
+        ],
+        "nll": 0.3930129084534687,
+        "brier": 0.22988960071145584
+      },
+      "costs": {
+        "trainable_params": 305858,
+        "total_params": 124745666,
+        "trainable_state_bytes": 1223432,
+        "peak_train_allocated_mb": 4038.28125,
+        "train_seconds": 62.20410548500058,
+        "latency_s_batch16": 0.18729876999987027,
+        "best_update": 150,
+        "best_val_macro_f1": 0.857097288676236,
+        "lr": 0.001,
+        "hand_derived_params": 305858,
+        "params_match": true
+      },
+      "trainable_params": 305858,
+      "peft_params": 304320,
+      "mechanism": null,
+      "step0_max_abs_logit_diff": 5.245208740234375e-06
+    },
+    "adapter|sigma1e-3": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8392857142857143,
+        "macro_f1": 0.8388231531819635,
+        "f1_negative": 0.8301886792452831,
+        "f1_positive": 0.847457627118644,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            88,
+            24,
+            0
+          ],
+          [
+            12,
+            100,
+            0
+          ]
+        ],
+        "nll": 0.40193088675586025,
+        "brier": 0.23652610840123403
+      },
+      "costs": {
+        "trainable_params": 305858,
+        "total_params": 124745666,
+        "trainable_state_bytes": 1223432,
+        "peak_train_allocated_mb": 4038.28125,
+        "train_seconds": 62.145897113004594,
+        "latency_s_batch16": 0.18752774199992928,
+        "best_update": 150,
+        "best_val_macro_f1": 0.8482021844853703,
+        "lr": 0.001,
+        "hand_derived_params": 305858,
+        "params_match": true
+      },
+      "trainable_params": 305858,
+      "peft_params": 304320,
+      "mechanism": null,
+      "step0_max_abs_logit_diff": 0.0013070106506347656
+    },
+    "adapter|sigma1e-2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8526785714285714,
+        "macro_f1": 0.8524403633097115,
+        "f1_negative": 0.8465116279069768,
+        "f1_positive": 0.8583690987124464,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            91,
+            21,
+            0
+          ],
+          [
+            12,
+            100,
+            0
+          ]
+        ],
+        "nll": 0.40162725916672787,
+        "brier": 0.23836082358477814
+      },
+      "costs": {
+        "trainable_params": 305858,
+        "total_params": 124745666,
+        "trainable_state_bytes": 1223432,
+        "peak_train_allocated_mb": 4038.28125,
+        "train_seconds": 62.34955729999865,
+        "latency_s_batch16": 0.18642791100000977,
+        "best_update": 150,
+        "best_val_macro_f1": 0.8658039779535107,
+        "lr": 0.001,
+        "hand_derived_params": 305858,
+        "params_match": true
+      },
+      "trainable_params": 305858,
+      "peft_params": 304320,
+      "mechanism": null,
+      "step0_max_abs_logit_diff": 0.17232584953308105
+    },
+    "adapter|sigma1e-1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.5,
+        "macro_f1": 0.3333333333333333,
+        "f1_negative": 0.6666666666666666,
+        "f1_positive": 0.0,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            112,
+            0,
+            0
+          ],
+          [
+            112,
+            0,
+            0
+          ]
+        ],
+        "nll": 1.1256692741080554,
+        "brier": 0.7891312732262664
+      },
+      "costs": {
+        "trainable_params": 305858,
+        "total_params": 124745666,
+        "trainable_state_bytes": 1223432,
+        "peak_train_allocated_mb": 4038.28125,
+        "train_seconds": 61.89520777400685,
+        "latency_s_batch16": 0.18574482199983322,
+        "best_update": 25,
+        "best_val_macro_f1": 0.3333333333333333,
+        "lr": 0.001,
+        "hand_derived_params": 305858,
+        "params_match": true
+      },
+      "trainable_params": 305858,
+      "peft_params": 304320,
+      "mechanism": null,
+      "step0_max_abs_logit_diff": 8.666459083557129
+    },
+    "adapter_ablation": [
+      {
+        "ablation": "layer 0",
+        "layers": [
+          0
+        ],
+        "macro_f1": 0.8658039779535107,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.009036379645467552,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 1",
+        "layers": [
+          1
+        ],
+        "macro_f1": 0.8748403575989783,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.0,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 2",
+        "layers": [
+          2
+        ],
+        "macro_f1": 0.8748403575989783,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.0,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 3",
+        "layers": [
+          3
+        ],
+        "macro_f1": 0.8567316917173009,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.018108665881677366,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 4",
+        "layers": [
+          4
+        ],
+        "macro_f1": 0.8476190476190476,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.027221309979930663,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 5",
+        "layers": [
+          5
+        ],
+        "macro_f1": 0.8482021844853703,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.026638173113607944,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 6",
+        "layers": [
+          6
+        ],
+        "macro_f1": 0.8476190476190476,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.027221309979930663,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 7",
+        "layers": [
+          7
+        ],
+        "macro_f1": 0.8564102564102565,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.018430101188721792,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 8",
+        "layers": [
+          8
+        ],
+        "macro_f1": 0.8748403575989783,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.0,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 9",
+        "layers": [
+          9
+        ],
+        "macro_f1": 0.8287048217016824,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.04613553589729591,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 10",
+        "layers": [
+          10
+        ],
+        "macro_f1": 0.8748403575989783,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.0,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "layer 11",
+        "layers": [
+          11
+        ],
+        "macro_f1": 0.8658039779535107,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.009036379645467552,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "lower (0-5)",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "macro_f1": 0.7908921178667099,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.08394823973226839,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "upper (6-11)",
+        "layers": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "macro_f1": 0.5143288084464556,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.3605115491525227,
+        "restore_max_logit_diff": 0.0
+      },
+      {
+        "ablation": "all",
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "macro_f1": 0.3485666805151641,
+        "intact_macro_f1": 0.8748403575989783,
+        "drop": 0.5262736770838141,
+        "restore_max_logit_diff": 0.0
+      }
+    ],
+    "lora|q|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8258928571428571,
+        "macro_f1": 0.8257226644323419,
+        "f1_negative": 0.8311688311688312,
+        "f1_positive": 0.8202764976958525,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            96,
+            16,
+            0
+          ],
+          [
+            23,
+            89,
+            0
+          ]
+        ],
+        "nll": 0.38492616744983327,
+        "brier": 0.24721674241461766
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4077.2041015625,
+        "train_seconds": 64.43750723400262,
+        "latency_s_batch16": 0.18691196999998283,
+        "best_update": 150,
+        "best_val_macro_f1": 0.8302353410450738,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "q",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 34.050636291503906,
+        "max_grad_B": 0.0,
+        "merge_max_abs_diff": 1.52587890625e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|k|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8482142857142857,
+        "macro_f1": 0.8481658692185008,
+        "f1_negative": 0.8454545454545455,
+        "f1_positive": 0.8508771929824561,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            93,
+            19,
+            0
+          ],
+          [
+            15,
+            97,
+            0
+          ]
+        ],
+        "nll": 0.387181530828602,
+        "brier": 0.23745825306568252
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4077.2041015625,
+        "train_seconds": 64.50841036700103,
+        "latency_s_batch16": 0.18683822200000577,
+        "best_update": 125,
+        "best_val_macro_f1": 0.8482021844853703,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "k",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 35.489219665527344,
+        "max_grad_B": 0.0,
+        "merge_max_abs_diff": 1.9073486328125e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|v|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8526785714285714,
+        "macro_f1": 0.8524403633097115,
+        "f1_negative": 0.8465116279069768,
+        "f1_positive": 0.8583690987124464,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            91,
+            21,
+            0
+          ],
+          [
+            12,
+            100,
+            0
+          ]
+        ],
+        "nll": 0.37774969419124466,
+        "brier": 0.2319929201109844
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4077.2041015625,
+        "train_seconds": 64.26824018799834,
+        "latency_s_batch16": 0.18701944099984757,
+        "best_update": 150,
+        "best_val_macro_f1": 0.8659752692461109,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "v",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 61.37689971923828,
+        "max_grad_B": 0.0,
+        "merge_max_abs_diff": 3.814697265625e-06,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|o|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8482142857142857,
+        "macro_f1": 0.8480204342273308,
+        "f1_negative": 0.853448275862069,
+        "f1_positive": 0.8425925925925926,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            99,
+            13,
+            0
+          ],
+          [
+            21,
+            91,
+            0
+          ]
+        ],
+        "nll": 0.3963453969882219,
+        "brier": 0.24995247312578933
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4067.0791015625,
+        "train_seconds": 63.130649114998505,
+        "latency_s_batch16": 0.18610228100033055,
+        "best_update": 150,
+        "best_val_macro_f1": 0.8212005108556832,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "o",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 67.8975830078125,
+        "max_grad_B": 0.0,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|qk|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8258928571428571,
+        "macro_f1": 0.8254719808210969,
+        "f1_negative": 0.8340425531914893,
+        "f1_positive": 0.8169014084507042,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            98,
+            14,
+            0
+          ],
+          [
+            25,
+            87,
+            0
+          ]
+        ],
+        "nll": 0.3963779110078492,
+        "brier": 0.2510463877399293
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4086.2041015625,
+        "train_seconds": 67.06953615899965,
+        "latency_s_batch16": 0.19136788300011176,
+        "best_update": 100,
+        "best_val_macro_f1": 0.8660607510165033,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "qk",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 31.685993194580078,
+        "max_grad_B": 0.0,
+        "merge_max_abs_diff": 1.430511474609375e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|qv|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8303571428571429,
+        "macro_f1": 0.8303030303030303,
+        "f1_negative": 0.8333333333333334,
+        "f1_positive": 0.8272727272727273,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            95,
+            17,
+            0
+          ],
+          [
+            21,
+            91,
+            0
+          ]
+        ],
+        "nll": 0.3939709560994193,
+        "brier": 0.24301930948002917
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4086.2041015625,
+        "train_seconds": 67.05357334299879,
+        "latency_s_batch16": 0.1900522149999233,
+        "best_update": 150,
+        "best_val_macro_f1": 0.8749601275917065,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "qv",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 40.646854400634766,
+        "max_grad_B": 0.0,
+        "merge_max_abs_diff": 1.430511474609375e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|qkvo|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8303571428571429,
+        "macro_f1": 0.8303436179542374,
+        "f1_negative": 0.831858407079646,
+        "f1_positive": 0.8288288288288288,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            94,
+            18,
+            0
+          ],
+          [
+            20,
+            92,
+            0
+          ]
+        ],
+        "nll": 0.40671728049146505,
+        "brier": 0.24527516948792183
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4104.20703125,
+        "train_seconds": 72.27603419100569,
+        "latency_s_batch16": 0.19564546499987046,
+        "best_update": 150,
+        "best_val_macro_f1": 0.8748403575989783,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "qkvo",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 39.027366638183594,
+        "max_grad_B": 0.0,
+        "merge_max_abs_diff": 2.002716064453125e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|q|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8482142857142857,
+        "macro_f1": 0.8482021844853703,
+        "f1_negative": 0.8495575221238938,
+        "f1_positive": 0.8468468468468469,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            96,
+            16,
+            0
+          ],
+          [
+            18,
+            94,
+            0
+          ]
+        ],
+        "nll": 0.35718856834831886,
+        "brier": 0.22943461418984137
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4077.2041015625,
+        "train_seconds": 64.2122933859996,
+        "latency_s_batch16": 0.18651872199961872,
+        "best_update": 150,
+        "best_val_macro_f1": 0.8482021844853703,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "q",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 3.935455083847046,
+        "merge_max_abs_diff": 1.52587890625e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|k|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8616071428571429,
+        "macro_f1": 0.8614718614718615,
+        "f1_negative": 0.8571428571428571,
+        "f1_positive": 0.8658008658008658,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            93,
+            19,
+            0
+          ],
+          [
+            12,
+            100,
+            0
+          ]
+        ],
+        "nll": 0.37146486894835945,
+        "brier": 0.2289924068081653
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4077.2041015625,
+        "train_seconds": 64.20300987899827,
+        "latency_s_batch16": 0.18637572700026794,
+        "best_update": 125,
+        "best_val_macro_f1": 0.8482021844853703,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "k",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 2.763235092163086,
+        "merge_max_abs_diff": 1.9073486328125e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|v|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8482142857142857,
+        "macro_f1": 0.8482021844853703,
+        "f1_negative": 0.8468468468468469,
+        "f1_positive": 0.8495575221238938,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            94,
+            18,
+            0
+          ],
+          [
+            16,
+            96,
+            0
+          ]
+        ],
+        "nll": 0.38111701745792825,
+        "brier": 0.23421720516596523
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4077.2041015625,
+        "train_seconds": 64.34369791600147,
+        "latency_s_batch16": 0.18695812699979797,
+        "best_update": 125,
+        "best_val_macro_f1": 0.8660607510165033,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "v",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 12.347637176513672,
+        "merge_max_abs_diff": 3.814697265625e-06,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|o|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8258928571428571,
+        "macro_f1": 0.8258893871449926,
+        "f1_negative": 0.8266666666666667,
+        "f1_positive": 0.8251121076233184,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            93,
+            19,
+            0
+          ],
+          [
+            20,
+            92,
+            0
+          ]
+        ],
+        "nll": 0.3793978828739526,
+        "brier": 0.23568057249262503
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4067.0791015625,
+        "train_seconds": 63.23432070199988,
+        "latency_s_batch16": 0.18611812300014208,
+        "best_update": 150,
+        "best_val_macro_f1": 0.857097288676236,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "o",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 9.430123329162598,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|qk|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8392857142857143,
+        "macro_f1": 0.8392344497607656,
+        "f1_negative": 0.8363636363636363,
+        "f1_positive": 0.8421052631578947,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            92,
+            20,
+            0
+          ],
+          [
+            16,
+            96,
+            0
+          ]
+        ],
+        "nll": 0.37167989268231405,
+        "brier": 0.2346938178406241
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4086.2041015625,
+        "train_seconds": 67.07519484399972,
+        "latency_s_batch16": 0.19048691399984818,
+        "best_update": 125,
+        "best_val_macro_f1": 0.857097288676236,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "qk",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 2.898953437805176,
+        "merge_max_abs_diff": 1.430511474609375e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|qv|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8303571428571429,
+        "macro_f1": 0.8292545935970472,
+        "f1_negative": 0.8429752066115702,
+        "f1_positive": 0.8155339805825242,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            102,
+            10,
+            0
+          ],
+          [
+            28,
+            84,
+            0
+          ]
+        ],
+        "nll": 0.3875559376645385,
+        "brier": 0.25124690464340765
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4086.2041015625,
+        "train_seconds": 67.09371426000052,
+        "latency_s_batch16": 0.19032040199999756,
+        "best_update": 100,
+        "best_val_macro_f1": 0.865546218487395,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "qv",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 6.693083763122559,
+        "merge_max_abs_diff": 1.430511474609375e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lora|qkvo|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8303571428571429,
+        "macro_f1": 0.8303030303030303,
+        "f1_negative": 0.8333333333333334,
+        "f1_positive": 0.8272727272727273,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            95,
+            17,
+            0
+          ],
+          [
+            21,
+            91,
+            0
+          ]
+        ],
+        "nll": 0.3473445405216184,
+        "brier": 0.218969401302086
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4104.20703125,
+        "train_seconds": 72.64016738699775,
+        "latency_s_batch16": 0.1947559939999337,
+        "best_update": 125,
+        "best_val_macro_f1": 0.8571428571428571,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lora",
+        "targets": "qkvo",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 4.494182109832764,
+        "merge_max_abs_diff": 2.002716064453125e-05,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lorma|q|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.6607142857142857,
+        "macro_f1": 0.6607142857142857,
+        "f1_negative": 0.6607142857142857,
+        "f1_positive": 0.6607142857142857,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            74,
+            38,
+            0
+          ],
+          [
+            38,
+            74,
+            0
+          ]
+        ],
+        "nll": 0.6268100928285926,
+        "brier": 0.4372090447933966
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4094.7041015625,
+        "train_seconds": 67.81595045599533,
+        "latency_s_batch16": 0.1993763319997015,
+        "best_update": 150,
+        "best_val_macro_f1": 0.6674957875310921,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "q",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 211.0071258544922,
+        "max_grad_B": 0.0,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lorma|k|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.78125,
+        "macro_f1": 0.7810361681329423,
+        "f1_negative": 0.7741935483870968,
+        "f1_positive": 0.7878787878787878,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            84,
+            28,
+            0
+          ],
+          [
+            21,
+            91,
+            0
+          ]
+        ],
+        "nll": 0.45240080671573885,
+        "brier": 0.29576845238290705
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4094.7041015625,
+        "train_seconds": 67.86152568499529,
+        "latency_s_batch16": 0.19885341100052756,
+        "best_update": 75,
+        "best_val_macro_f1": 0.8571428571428571,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "k",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 222.26046752929688,
+        "max_grad_B": 0.0,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lorma|v|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8571428571428571,
+        "macro_f1": 0.8571314677509367,
+        "f1_negative": 0.8558558558558559,
+        "f1_positive": 0.8584070796460177,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            95,
+            17,
+            0
+          ],
+          [
+            15,
+            97,
+            0
+          ]
+        ],
+        "nll": 0.4293326178725776,
+        "brier": 0.24530334429143488
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4094.7041015625,
+        "train_seconds": 67.67992261699965,
+        "latency_s_batch16": 0.19851507100065646,
+        "best_update": 75,
+        "best_val_macro_f1": 0.8839193175476361,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "v",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 282.31121826171875,
+        "max_grad_B": 0.0,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lorma|qv|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.7321428571428571,
+        "macro_f1": 0.7295339290026563,
+        "f1_negative": 0.7560975609756098,
+        "f1_positive": 0.7029702970297029,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            93,
+            19,
+            0
+          ],
+          [
+            41,
+            71,
+            0
+          ]
+        ],
+        "nll": 0.5509193883838909,
+        "brier": 0.3685471531831676
+      },
+      "costs": {
+        "trainable_params": 296450,
+        "total_params": 124736258,
+        "trainable_state_bytes": 1185800,
+        "peak_train_allocated_mb": 4122.1923828125,
+        "train_seconds": 73.38740389000304,
+        "latency_s_batch16": 0.21289986100055103,
+        "best_update": 25,
+        "best_val_macro_f1": 0.5989583333333333,
+        "lr": 0.001,
+        "hand_derived_params": 296450,
+        "params_match": true
+      },
+      "trainable_params": 296450,
+      "peft_params": 294912,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "qv",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 280.34539794921875,
+        "max_grad_B": 0.0,
+        "only_target_blocks_change": true,
+        "counted_params": 294912,
+        "hand_params": 294912,
+        "params_match": true
+      }
+    },
+    "lorma|qkv|exp1": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.5892857142857143,
+        "macro_f1": 0.5771156529590413,
+        "f1_negative": 0.648854961832061,
+        "f1_positive": 0.5053763440860215,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            85,
+            27,
+            0
+          ],
+          [
+            65,
+            47,
+            0
+          ]
+        ],
+        "nll": 0.6807520165831574,
+        "brier": 0.4876487904712796
+      },
+      "costs": {
+        "trainable_params": 443906,
+        "total_params": 124883714,
+        "trainable_state_bytes": 1775624,
+        "peak_train_allocated_mb": 4146.5556640625,
+        "train_seconds": 79.91140251200068,
+        "latency_s_batch16": 0.22590602400032367,
+        "best_update": 150,
+        "best_val_macro_f1": 0.5095430884904569,
+        "lr": 0.001,
+        "hand_derived_params": 443906,
+        "params_match": true
+      },
+      "trainable_params": 443906,
+      "peft_params": 442368,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "qkv",
+        "swap_ab": true,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 254.05682373046875,
+        "max_grad_B": 0.0,
+        "only_target_blocks_change": true,
+        "counted_params": 442368,
+        "hand_params": 442368,
+        "params_match": true
+      }
+    },
+    "lorma|q|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8616071428571429,
+        "macro_f1": 0.861604384653712,
+        "f1_negative": 0.8609865470852018,
+        "f1_positive": 0.8622222222222222,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            96,
+            16,
+            0
+          ],
+          [
+            15,
+            97,
+            0
+          ]
+        ],
+        "nll": 0.339213565837885,
+        "brier": 0.21047643328646323
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4094.7041015625,
+        "train_seconds": 67.89359279600103,
+        "latency_s_batch16": 0.19822929600013595,
+        "best_update": 125,
+        "best_val_macro_f1": 0.8838452333466295,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "q",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 13.098318099975586,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lorma|k|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8348214285714286,
+        "macro_f1": 0.8348181365221724,
+        "f1_negative": 0.8355555555555556,
+        "f1_positive": 0.8340807174887892,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            94,
+            18,
+            0
+          ],
+          [
+            19,
+            93,
+            0
+          ]
+        ],
+        "nll": 0.3545679696442136,
+        "brier": 0.22649469403851624
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4094.7041015625,
+        "train_seconds": 67.82346311199672,
+        "latency_s_batch16": 0.1981690710008479,
+        "best_update": 125,
+        "best_val_macro_f1": 0.8838452333466295,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "k",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 22.881315231323242,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lorma|v|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8258928571428571,
+        "macro_f1": 0.8258060656816415,
+        "f1_negative": 0.821917808219178,
+        "f1_positive": 0.8296943231441049,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            90,
+            22,
+            0
+          ],
+          [
+            17,
+            95,
+            0
+          ]
+        ],
+        "nll": 0.39000704701709743,
+        "brier": 0.24500948829787644
+      },
+      "costs": {
+        "trainable_params": 148994,
+        "total_params": 124588802,
+        "trainable_state_bytes": 595976,
+        "peak_train_allocated_mb": 4094.7041015625,
+        "train_seconds": 67.73432246200082,
+        "latency_s_batch16": 0.19835320099991804,
+        "best_update": 150,
+        "best_val_macro_f1": 0.857097288676236,
+        "lr": 0.001,
+        "hand_derived_params": 148994,
+        "params_match": true
+      },
+      "trainable_params": 148994,
+      "peft_params": 147456,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "v",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 52.16093444824219,
+        "only_target_blocks_change": true,
+        "counted_params": 147456,
+        "hand_params": 147456,
+        "params_match": true
+      }
+    },
+    "lorma|qv|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8258928571428571,
+        "macro_f1": 0.8258616221819124,
+        "f1_negative": 0.8281938325991189,
+        "f1_positive": 0.8235294117647058,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            94,
+            18,
+            0
+          ],
+          [
+            21,
+            91,
+            0
+          ]
+        ],
+        "nll": 0.35580492820731713,
+        "brier": 0.2294999040934577
+      },
+      "costs": {
+        "trainable_params": 296450,
+        "total_params": 124736258,
+        "trainable_state_bytes": 1185800,
+        "peak_train_allocated_mb": 4122.1923828125,
+        "train_seconds": 73.53063053599908,
+        "latency_s_batch16": 0.2127697360001548,
+        "best_update": 100,
+        "best_val_macro_f1": 0.8838452333466295,
+        "lr": 0.001,
+        "hand_derived_params": 296450,
+        "params_match": true
+      },
+      "trainable_params": 296450,
+      "peft_params": 294912,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "qv",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 72.30421447753906,
+        "only_target_blocks_change": true,
+        "counted_params": 294912,
+        "hand_params": 294912,
+        "params_match": true
+      }
+    },
+    "lorma|qkv|exp2": {
+      "test": {
+        "n": 224,
+        "accuracy": 0.8392857142857143,
+        "macro_f1": 0.8392857142857143,
+        "f1_negative": 0.8392857142857143,
+        "f1_positive": 0.8392857142857143,
+        "support": [
+          112,
+          112
+        ],
+        "invalid_rate": 0.0,
+        "confusion[true][pred0,pred1,invalid]": [
+          [
+            94,
+            18,
+            0
+          ],
+          [
+            18,
+            94,
+            0
+          ]
+        ],
+        "nll": 0.3454862285958014,
+        "brier": 0.2154752259297083
+      },
+      "costs": {
+        "trainable_params": 443906,
+        "total_params": 124883714,
+        "trainable_state_bytes": 1775624,
+        "peak_train_allocated_mb": 4146.5556640625,
+        "train_seconds": 79.85745001700252,
+        "latency_s_batch16": 0.22660287000053358,
+        "best_update": 50,
+        "best_val_macro_f1": 0.8569604086845466,
+        "lr": 0.001,
+        "hand_derived_params": 443906,
+        "params_match": true
+      },
+      "trainable_params": 443906,
+      "peft_params": 442368,
+      "mechanism": {
+        "method": "lorma",
+        "targets": "qkv",
+        "swap_ab": false,
+        "step0_max_abs_diff": 0.0,
+        "step0_equals_base": true,
+        "grad_pattern_ok": true,
+        "max_grad_A": 0.0,
+        "max_grad_B": 56.940372467041016,
+        "only_target_blocks_change": true,
+        "counted_params": 442368,
+        "hand_params": 442368,
+        "params_match": true
+      }
+    }
+  }
+}

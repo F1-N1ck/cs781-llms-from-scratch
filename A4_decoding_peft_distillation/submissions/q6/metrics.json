@@ -1,0 +1,524 @@
+{
+  "teacher": {
+    "n": 224,
+    "accuracy": 0.9017857142857143,
+    "macro_f1": 0.901777884078769,
+    "f1_negative": 0.9026548672566371,
+    "f1_positive": 0.9009009009009009,
+    "support": [
+      112,
+      112
+    ],
+    "invalid_rate": 0.0,
+    "confusion[true][pred0,pred1,invalid]": [
+      [
+        102,
+        10,
+        0
+      ],
+      [
+        12,
+        100,
+        0
+      ]
+    ],
+    "nll": 0.2498432111856768,
+    "brier": 0.14867527572029085,
+    "code_mass": 0.9996520280838013
+  },
+  "ce": {
+    "test": {
+      "n": 224,
+      "accuracy": 0.8303571428571429,
+      "macro_f1": 0.8303030303030303,
+      "f1_negative": 0.8333333333333334,
+      "f1_positive": 0.8272727272727273,
+      "support": [
+        112,
+        112
+      ],
+      "invalid_rate": 0.0,
+      "confusion[true][pred0,pred1,invalid]": [
+        [
+          95,
+          17,
+          0
+        ],
+        [
+          21,
+          91,
+          0
+        ]
+      ],
+      "nll": 0.4458842419441607,
+      "brier": 0.2611673969363145
+    },
+    "prompt_test": {
+      "n": 42,
+      "accuracy": 0.8571428571428571,
+      "macro_f1": 0.8568181818181818,
+      "f1_negative": 0.85,
+      "f1_positive": 0.8636363636363636,
+      "support": [
+        21,
+        21
+      ],
+      "invalid_rate": 0.0,
+      "confusion[true][pred0,pred1,invalid]": [
+        [
+          17,
+          4,
+          0
+        ],
+        [
+          2,
+          19,
+          0
+        ]
+      ],
+      "nll": 0.5867537000009231,
+      "brier": 0.306124240168737
+    },
+    "costs": {
+      "trainable_params": 81914114,
+      "total_params": 81914114,
+      "saved_bytes": 327656456,
+      "resident_mb": 315.36572265625,
+      "parameter_bytes": 327656456,
+      "peak_train_allocated_mb": 4658.5751953125,
+      "train_seconds": 49.8529127630045,
+      "latency_s_batch16": 0.09194593300071574,
+      "best_update": 150,
+      "best_val_macro_f1": 0.8749601275917065,
+      "lr": 5e-05,
+      "tau": 2.0,
+      "kd_weight": 0.0
+    }
+  },
+  "kd": {
+    "test": {
+      "n": 224,
+      "accuracy": 0.8258928571428571,
+      "macro_f1": 0.8257226644323419,
+      "f1_negative": 0.8311688311688312,
+      "f1_positive": 0.8202764976958525,
+      "support": [
+        112,
+        112
+      ],
+      "invalid_rate": 0.0,
+      "confusion[true][pred0,pred1,invalid]": [
+        [
+          96,
+          16,
+          0
+        ],
+        [
+          23,
+          89,
+          0
+        ]
+      ],
+      "nll": 0.40963044321454234,
+      "brier": 0.2443883162375415
+    },
+    "prompt_test": {
+      "n": 42,
+      "accuracy": 0.8095238095238095,
+      "macro_f1": 0.8095238095238095,
+      "f1_negative": 0.8095238095238095,
+      "f1_positive": 0.8095238095238095,
+      "support": [
+        21,
+        21
+      ],
+      "invalid_rate": 0.0,
+      "confusion[true][pred0,pred1,invalid]": [
+        [
+          17,
+          4,
+          0
+        ],
+        [
+          4,
+          17,
+          0
+        ]
+      ],
+      "nll": 0.5119300501991174,
+      "brier": 0.29162279241441125
+    },
+    "costs": {
+      "trainable_params": 81914114,
+      "total_params": 81914114,
+      "saved_bytes": 327656456,
+      "resident_mb": 315.36572265625,
+      "parameter_bytes": 327656456,
+      "peak_train_allocated_mb": 4658.5751953125,
+      "train_seconds": 49.484633215998656,
+      "latency_s_batch16": 0.09239098400030343,
+      "best_update": 150,
+      "best_val_macro_f1": 0.8839193175476361,
+      "lr": 5e-05,
+      "tau": 2.0,
+      "kd_weight": 0.5
+    }
+  },
+  "agreement": {
+    "ce": 0.8482142857142857,
+    "kd": 0.8526785714285714
+  },
+  "conditional_accuracy": {
+    "ce": {
+      "teacher_right": 0.8762376237623762,
+      "teacher_wrong": 0.4090909090909091,
+      "n_teacher_right": 202,
+      "n_teacher_wrong": 22,
+      "agrees_with_teacher_when_teacher_wrong": 0.5909090909090909
+    },
+    "kd": {
+      "teacher_right": 0.8762376237623762,
+      "teacher_wrong": 0.36363636363636365,
+      "n_teacher_right": 202,
+      "n_teacher_wrong": 22,
+      "agrees_with_teacher_when_teacher_wrong": 0.6363636363636364
+    }
+  },
+  "teacher_cache": {
+    "all_train_ids_present": true,
+    "duplicates": 0,
+    "held_out_ids_in_cache": 0,
+    "n_train": 896,
+    "n_cached": 896,
+    "ids_not_in_train": 0,
+    "rejected_rows": 0,
+    "stale_shards": 0,
+    "logits_finite": true,
+    "logits_dtype": "torch.float32",
+    "label_order": [
+      "negative",
+      "positive"
+    ],
+    "mean_code_mass": 0.9996398091316223,
+    "teacher_accuracy_on_train": 0.9017857142857143,
+    "provenance_fingerprint": "692fbe6744717bb7865469e1a45777ee",
+    "seconds": 228.92728795399762,
+    "bytes": 117782,
+    "shards": 14,
+    "rows_reused": 0,
+    "rows_scored_now": 896
+  },
+  "temperature_diagnostic": [
+    {
+      "tau": 1.0,
+      "teacher_entropy_nats": 0.1072385311126709,
+      "max_entropy_nats": 0.6931471805599453,
+      "kd_with_tau2": 0.9513527154922485,
+      "kd_without_tau2": 0.9513527154922485,
+      "grad_norm_with_tau2": 0.21745336055755615,
+      "grad_norm_without_tau2": 0.21745336055755615,
+      "ce_grad_norm": 0.2357465922832489
+    },
+    {
+      "tau": 2.0,
+      "teacher_entropy_nats": 0.32351720333099365,
+      "max_entropy_nats": 0.6931471805599453,
+      "kd_with_tau2": 2.0334019660949707,
+      "kd_without_tau2": 0.5083504915237427,
+      "grad_norm_with_tau2": 0.3339710235595703,
+      "grad_norm_without_tau2": 0.08349275588989258,
+      "ce_grad_norm": 0.2357465922832489
+    },
+    {
+      "tau": 4.0,
+      "teacher_entropy_nats": 0.5488047003746033,
+      "max_entropy_nats": 0.6931471805599453,
+      "kd_with_tau2": 3.0091161727905273,
+      "kd_without_tau2": 0.18806976079940796,
+      "grad_norm_with_tau2": 0.4229338467121124,
+      "grad_norm_without_tau2": 0.026433365419507027,
+      "ce_grad_norm": 0.2357465922832489
+    }
+  ],
+  "reload_check": {
+    "review_ids": [
+      "imdb-3677afba46df9fdcfbc6100d88deb74d27960951f879eabeb2fa5568f2a76012",
+      "imdb-fca2d8709b6bbbc71c4a8dcb93d488441c56f9e305761ee9f28fe529a0bbcc11",
+      "imdb-790b65c68888733670372063135992adc25a8cea649c15501a508e01a958febb"
+    ],
+    "texts": [
+      "An uptight voyeur who wants to commit suicide encounters a free spirited bad-seed who has 5 weeks to live and then they're off to discover America. Get the idea? There's not an original moment in this whole movie.",
+      "Eight academy nominations? It's beyond belief. I can only think it was a very bad year - even by Hollywood standards. With Huston as director and Jack Nicholson and Kathleen Turner as leads I probably would have swallowed the bait and watched this anyway, but the Oscar nominations really sold it to me, and I feel distinctly cheated as a result.<br /><br />So it's a black comedy is it? Can anyone tell me where the humour is in Prizzi's Honor? It's certainly tasteless (the shooting in the head of a policeman's wife is but another supposedly comic interlude in this intended farce about mafia life) but with the exception of a joke about 'your favourite Mexican cigars' (which I imagine is an old joke for Americans who have been officially forbidden from buying anything Cuban for the last 50 years) I failed to spot anything of a comic nature - and I did try. There is a lot of Mafia clich\u00e9 but clich\u00e9 doesn't constitute humour in my book.<br /><br />Is it a romantic comedy of sorts? Never. The characters and their relationships are so completely incredible and shallow that they are on a par with Ben Afleck and Jennifer Lopez in Gigli.<br /><br />Is it a cleverly devised parody about the Mafia? Not in a million years. The plot is just pointlessly absurd rather than comically absurd, and it usually just has the feel of a really bad (and cheap) Mafia movie. It feels more like a homage than a parody.<br /><br />With one-dimensional characters and little in the way of humour written for them, the actors are left doing dodgy accents and pulling faces. Well it isn't enough; even when the face is being pulled by that master of the comic facial expression, Jack Nicholson (repleat with puffed up top lip ... now is that meant to be a parody of Brando's padded jowls in The Godfather?... Oh! Who cares?... all I know is, it isn't funny).<br /><br />Throw in some slow, plodding direction (this film drags on for 2 hours), some hopelessly daft and clich\u00e9d dialogue such as; \"You remember the Camora? Well we're far bigger, we'll track you down wherever you go\", and clich\u00e9d mannerisms and you'll be reaching for that fast forward button before you can say \"capiche?\". Prizzi's Honor is far from being Huston's \"masterpiece\" and is rather a very poor last work. It's definitely one work in the great director's canon that should be given a concrete overcoat and tossed into the Hudson River.",
+      "Terrible film made on a budget of about $9.99. Very obvious miniature sets used, poor acting and an awful storyline concerning aliens who use discarded meat from a butcher shop as fuel for their spaceship. The film contains some blood (not enough to disturb) and a character with an eggbeater replacing one of his hands. (Yes you read that correctly.)<br /><br />One saving grace was a song performed at the \"talent show\" (how's that for irony?) by a punk/new wave band that I think was called \"I'm A Heat Seeking Missile\". Other than that, this is not worth your time, not even on a \"so bad it's good\" level. Watch if you are into cheesy alien films, but anyone else should steer clear. <br /><br />Rating: 1 out of 10"
+    ],
+    "probs": {
+      "ce": [
+        [
+          0.8354835510253906,
+          0.16451646387577057
+        ],
+        [
+          0.9867580533027649,
+          0.013241948559880257
+        ],
+        [
+          0.8558511734008789,
+          0.14414885640144348
+        ]
+      ],
+      "kd": [
+        [
+          0.4378235340118408,
+          0.562176525592804
+        ],
+        [
+          0.9643214344978333,
+          0.035678550601005554
+        ],
+        [
+          0.9780517220497131,
+          0.021948253735899925
+        ]
+      ]
+    }
+  },
+  "teacher_prompt_test": {
+    "n": 42,
+    "accuracy": 0.9047619047619048,
+    "macro_f1": 0.9045454545454545,
+    "f1_negative": 0.9,
+    "f1_positive": 0.9090909090909091,
+    "support": [
+      21,
+      21
+    ],
+    "invalid_rate": 0.0,
+    "confusion[true][pred0,pred1,invalid]": [
+      [
+        18,
+        3,
+        0
+      ],
+      [
+        1,
+        20,
+        0
+      ]
+    ],
+    "nll": 0.3151471711653692,
+    "brier": 0.16615632958223106,
+    "code_mass": 0.9996148943901062
+  },
+  "teacher_costs": {
+    "total_params": 1544803840,
+    "saved_bytes": 800527252,
+    "adapter_bytes": 4358144,
+    "base_nf4_bytes_estimated": 796169108,
+    "resident_mb": 4597.64892578125,
+    "peak_inference_mb": 4825.56591796875,
+    "latency_s_batch16": 4.094897439999841,
+    "train_seconds": 1733.2035733769935
+  },
+  "teacher_cache_provenance": {
+    "teacher_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "teacher_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "adapter": "q5 nf4_final",
+    "adapter_path": "work/core/q5_nf4/best.pt",
+    "adapter_updates": 100,
+    "quantization": {
+      "quant_method": "QuantizationMethod.BITS_AND_BYTES",
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": "True",
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "load_in_4bit": "True",
+      "load_in_8bit": "False"
+    },
+    "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+    "tokenizer_class": "Qwen2Tokenizer",
+    "code_ids": [
+      32,
+      33
+    ],
+    "label_order": [
+      "negative",
+      "positive"
+    ],
+    "code_mapping": {
+      "A": "negative",
+      "B": "positive"
+    },
+    "wording": 0,
+    "review_tokens": 128,
+    "max_prompt_length": 256,
+    "logit_dtype": "float32"
+  },
+  "unit_checks": {
+    "lambda0_equals_ce_max_gap": 0.0,
+    "identical_logits_kd_max": 0.0,
+    "matches_reference_max_gap": 3.2782554626464844e-07,
+    "large_logits_loss_finite": true,
+    "large_logits_grad_finite": true,
+    "teacher_grad_is_none": true,
+    "student_grad_nonzero": true,
+    "parts_are_python_floats": true,
+    "passed": true
+  },
+  "visible_span": {
+    "student_tokens_limit": 128,
+    "teacher_review_tokens_limit": 128,
+    "teacher_prompt_limit": 256,
+    "student_truncated_fraction": 0.8303571428571429,
+    "teacher_truncated_fraction": 0.8348214285714286,
+    "student_mean_char_fraction_seen": 0.6185657610576715,
+    "teacher_mean_char_fraction_seen": 0.6192164657954037,
+    "n": 224
+  },
+  "bootstrap": [
+    {
+      "student": "ce",
+      "macro_f1_minus_teacher": -0.0714748537757387,
+      "boot_mean": -0.07178381381108437,
+      "ci95_low": -0.12085649539151122,
+      "ci95_high": -0.026511824412838735
+    },
+    {
+      "student": "kd",
+      "macro_f1_minus_teacher": -0.07605521964642714,
+      "boot_mean": -0.0760289489897586,
+      "ci95_low": -0.12540783569845518,
+      "ci95_high": -0.02680780601955557
+    },
+    {
+      "student": "kd vs ce",
+      "macro_f1_minus_teacher": -0.004580365870688441,
+      "boot_mean": -0.004245135178674196,
+      "ci95_low": -0.03600671779883661,
+      "ci95_high": 0.026821172474645355
+    }
+  ],
+  "error_examples": [
+    {
+      "student": "ce",
+      "kind": "copied",
+      "review_id": "imdb-f7bdc65f635a228f2fe554872a56f269b66fecd8b27bab87c936e10205a532ad",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "positive",
+      "student_prob_positive": 0.9136765599250793,
+      "student_visible_text": "The story starts off in the home of a little girl who is going to have a Birthday Party and both the mother and father seemed to act rather quiet and reserved with each other. They proceed to give their daughter her present which is from both of them and it stuck me funny the expressions on the two parents faces as they gave their child this gift, it was almost like, 'I hope she likes it'! There i"
+    },
+    {
+      "student": "ce",
+      "kind": "copied",
+      "review_id": "imdb-8ac3c980186a254620f52495f66690ccc1d5638e0c5a7046167ff415cbc68a00",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "positive",
+      "student_prob_positive": 0.9915544390678406,
+      "student_visible_text": "Well, I must say, I initially found this short to be quite average, but having watched it nearly 5 times since (its constantly shown on IFC), I've developed an enjoyment of the simple plot elements and reality of the situations presented. Sofia Coppola contributes a solid addition to the category."
+    },
+    {
+      "student": "ce",
+      "kind": "copied",
+      "review_id": "imdb-f3192544bba1a9f2029ab29e77b8221aa99fcf427eb128cc60f30f61ba6f2854",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "positive",
+      "student_prob_positive": 0.9924227595329285,
+      "student_visible_text": "This was a very nice concert by the one and only MJ. The choreography was excellent and the costumes were decent. The vocals were okay. i have to admit that his vocals were crap on Human Nature and Billie Jean. You couldn't hear him half the time. The other songs make up for the singing. The Highlights of the show are: Jam Smooth Criminal I Just Can't Stop Loving You She's Out Of My Life Thriller "
+    },
+    {
+      "student": "ce",
+      "kind": "avoided",
+      "review_id": "imdb-2d37786c539b16e379144fe5c109874a81ec1cbc97bb961d09315943a5d83e6b",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "negative",
+      "student_prob_positive": 0.11279541254043579,
+      "student_visible_text": "I've just been at the cinema in down town Prague watching this film. <br /><br />Not due to the poster I found very Holywood old-fashioned heroic<br /><br />style. Not due to the high level starring which remind me that most<br /><br />of those high starring French films are usually pathetic. But just<br /><br />because there are not so many films in my French mother tongue in a<br /><br />city li"
+    },
+    {
+      "student": "ce",
+      "kind": "avoided",
+      "review_id": "imdb-0efb8c083a4149dcf008bd26b2068dc19f7964806a360d29f1012c2aa5479d23",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "negative",
+      "student_prob_positive": 0.3208213150501251,
+      "student_visible_text": "Before I had seen this film, I had heard some negative comments about it. However, when watching it I found myself thinking \"ok, it's a little slow-paced but this is quite interesting\". As it built toward the end, it created a complex moral dilemma, leading to a shocking yet, within the context of the film, entirely believable decision with extremely powerful dramatic consequences. If this had bee"
+    },
+    {
+      "student": "ce",
+      "kind": "avoided",
+      "review_id": "imdb-a624bfa86cd2164d636dcaddd8eb346e8cbe9ec1547deae94f96ba232d10b2f9",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "negative",
+      "student_prob_positive": 0.03760863468050957,
+      "student_visible_text": "I couldn't help but laugh when I saw what the public could be made to think was email back in 1996. Apparently email is an interactive discussion (similar to a chat) with lame voice synthesis reading every comment out loud. And some of the other \"tech\" aspects are also laugh-out-loud funny. I'd swear the \"high tech\" communications centre she has actually has a few Commodore 64 monitors in it. Almo"
+    },
+    {
+      "student": "kd",
+      "kind": "copied",
+      "review_id": "imdb-f7bdc65f635a228f2fe554872a56f269b66fecd8b27bab87c936e10205a532ad",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "positive",
+      "student_prob_positive": 0.8198933005332947,
+      "student_visible_text": "The story starts off in the home of a little girl who is going to have a Birthday Party and both the mother and father seemed to act rather quiet and reserved with each other. They proceed to give their daughter her present which is from both of them and it stuck me funny the expressions on the two parents faces as they gave their child this gift, it was almost like, 'I hope she likes it'! There i"
+    },
+    {
+      "student": "kd",
+      "kind": "copied",
+      "review_id": "imdb-8ac3c980186a254620f52495f66690ccc1d5638e0c5a7046167ff415cbc68a00",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "positive",
+      "student_prob_positive": 0.9879462122917175,
+      "student_visible_text": "Well, I must say, I initially found this short to be quite average, but having watched it nearly 5 times since (its constantly shown on IFC), I've developed an enjoyment of the simple plot elements and reality of the situations presented. Sofia Coppola contributes a solid addition to the category."
+    },
+    {
+      "student": "kd",
+      "kind": "copied",
+      "review_id": "imdb-f3192544bba1a9f2029ab29e77b8221aa99fcf427eb128cc60f30f61ba6f2854",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "positive",
+      "student_prob_positive": 0.9711290597915649,
+      "student_visible_text": "This was a very nice concert by the one and only MJ. The choreography was excellent and the costumes were decent. The vocals were okay. i have to admit that his vocals were crap on Human Nature and Billie Jean. You couldn't hear him half the time. The other songs make up for the singing. The Highlights of the show are: Jam Smooth Criminal I Just Can't Stop Loving You She's Out Of My Life Thriller "
+    },
+    {
+      "student": "kd",
+      "kind": "avoided",
+      "review_id": "imdb-2d37786c539b16e379144fe5c109874a81ec1cbc97bb961d09315943a5d83e6b",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "negative",
+      "student_prob_positive": 0.1294027417898178,
+      "student_visible_text": "I've just been at the cinema in down town Prague watching this film. <br /><br />Not due to the poster I found very Holywood old-fashioned heroic<br /><br />style. Not due to the high level starring which remind me that most<br /><br />of those high starring French films are usually pathetic. But just<br /><br />because there are not so many films in my French mother tongue in a<br /><br />city li"
+    },
+    {
+      "student": "kd",
+      "kind": "avoided",
+      "review_id": "imdb-a624bfa86cd2164d636dcaddd8eb346e8cbe9ec1547deae94f96ba232d10b2f9",
+      "true": "negative",
+      "teacher": "positive",
+      "student_pred": "negative",
+      "student_prob_positive": 0.09073548763990402,
+      "student_visible_text": "I couldn't help but laugh when I saw what the public could be made to think was email back in 1996. Apparently email is an interactive discussion (similar to a chat) with lame voice synthesis reading every comment out loud. And some of the other \"tech\" aspects are also laugh-out-loud funny. I'd swear the \"high tech\" communications centre she has actually has a few Commodore 64 monitors in it. Almo"
+    },
+    {
+      "student": "kd",
+      "kind": "avoided",
+      "review_id": "imdb-f3bb3f8345de883064cf9fb6252243d4fa3cb119ac3b54df6bef4a213e0ce2eb",
+      "true": "positive",
+      "teacher": "negative",
+      "student_pred": "positive",
+      "student_prob_positive": 0.6513549089431763,
+      "student_visible_text": "Somewhere on IMDb there is a discussion about the greatest director of all times (Spielberg, Copolla and others are named there). The greatest argument was around Spielberg and whether he is or isn't a great director. The problem with Spielberg is that while he is a master technician, most of his films lack depth.Saving Ryan is really outstanding from a technical point of view, but its message is "
+    }
+  ],
+  "identical_data_order": true,
+  "profile": "core",
+  "small_updates": 150
+}

@@ -1,0 +1,217 @@
+{
+  "majority_baseline": {
+    "n": 224,
+    "accuracy": 0.5,
+    "macro_f1": 0.3333333333333333,
+    "f1_negative": 0.6666666666666666,
+    "f1_positive": 0.0,
+    "support": [
+      112,
+      112
+    ],
+    "invalid_rate": 0.0,
+    "confusion[true][pred0,pred1,invalid]": [
+      [
+        112,
+        0,
+        0
+      ],
+      [
+        112,
+        0,
+        0
+      ]
+    ],
+    "nll": 0.6931471805599453,
+    "brier": 0.5
+  },
+  "linear_probe": {
+    "test": {
+      "n": 224,
+      "accuracy": 0.6875,
+      "macro_f1": 0.6838709677419355,
+      "f1_negative": 0.717741935483871,
+      "f1_positive": 0.65,
+      "support": [
+        112,
+        112
+      ],
+      "invalid_rate": 0.0,
+      "confusion[true][pred0,pred1,invalid]": [
+        [
+          89,
+          23,
+          0
+        ],
+        [
+          47,
+          65,
+          0
+        ]
+      ],
+      "nll": 0.6048409830457866,
+      "brier": 0.4148464853775443
+    },
+    "prompt_test": {
+      "n": 42,
+      "accuracy": 0.6428571428571429,
+      "macro_f1": 0.6377228292121909,
+      "f1_negative": 0.6808510638297872,
+      "f1_positive": 0.5945945945945946,
+      "support": [
+        21,
+        21
+      ],
+      "invalid_rate": 0.0,
+      "confusion[true][pred0,pred1,invalid]": [
+        [
+          16,
+          5,
+          0
+        ],
+        [
+          10,
+          11,
+          0
+        ]
+      ],
+      "nll": 0.6273573320066463,
+      "brier": 0.4386564820976868
+    },
+    "costs": {
+      "trainable_params": 1538,
+      "total_params": 124441346,
+      "train_seconds": 31.278850509999756,
+      "examples_seen": 2400,
+      "tokens_seen": 296263,
+      "best_update": 150,
+      "best_val_macro_f1": 0.7385494647025679,
+      "peak_allocated_mb": 685.6123046875,
+      "backbone_dropout": 0.0,
+      "lr": 0.001
+    }
+  },
+  "full": {
+    "test": {
+      "n": 224,
+      "accuracy": 0.8303571428571429,
+      "macro_f1": 0.8303571428571429,
+      "f1_negative": 0.8303571428571429,
+      "f1_positive": 0.8303571428571429,
+      "support": [
+        112,
+        112
+      ],
+      "invalid_rate": 0.0,
+      "confusion[true][pred0,pred1,invalid]": [
+        [
+          93,
+          19,
+          0
+        ],
+        [
+          19,
+          93,
+          0
+        ]
+      ],
+      "nll": 0.3749724641986573,
+      "brier": 0.23799882076538784
+    },
+    "prompt_test": {
+      "n": 42,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8324786324786324,
+      "f1_negative": 0.8205128205128205,
+      "f1_positive": 0.8444444444444444,
+      "support": [
+        21,
+        21
+      ],
+      "invalid_rate": 0.0,
+      "confusion[true][pred0,pred1,invalid]": [
+        [
+          16,
+          5,
+          0
+        ],
+        [
+          2,
+          19,
+          0
+        ]
+      ],
+      "nll": 0.37172914401383617,
+      "brier": 0.22279258011049818
+    },
+    "costs": {
+      "trainable_params": 124441346,
+      "total_params": 124441346,
+      "train_seconds": 91.66649235500051,
+      "examples_seen": 2400,
+      "tokens_seen": 296263,
+      "best_update": 150,
+      "best_val_macro_f1": 0.8748403575989783,
+      "peak_allocated_mb": 2672.40869140625,
+      "backbone_dropout": 0.1,
+      "lr": 5e-05
+    }
+  },
+  "bootstrap_full_minus_probe": {
+    "point_diff": 0.14648617511520745,
+    "mean_diff": 0.14500358494612708,
+    "ci95_low": 0.077070328997093,
+    "ci95_high": 0.2153262867770772,
+    "repeats": 1000
+  },
+  "padding_invariance_max_abs_diff": 2.86102294921875e-06,
+  "resume_check": {
+    "updates": 6,
+    "batch_ids_equal": true,
+    "max_param_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "max_optimizer_state_diff": 0.0
+  },
+  "reload_check": {
+    "review_ids": [
+      "imdb-3677afba46df9fdcfbc6100d88deb74d27960951f879eabeb2fa5568f2a76012",
+      "imdb-fca2d8709b6bbbc71c4a8dcb93d488441c56f9e305761ee9f28fe529a0bbcc11",
+      "imdb-790b65c68888733670372063135992adc25a8cea649c15501a508e01a958febb"
+    ],
+    "texts": [
+      "An uptight voyeur who wants to commit suicide encounters a free spirited bad-seed who has 5 weeks to live and then they're off to discover America. Get the idea? There's not an original moment in this whole movie.",
+      "Eight academy nominations? It's beyond belief. I can only think it was a very bad year - even by Hollywood standards. With Huston as director and Jack Nicholson and Kathleen Turner as leads I probably would have swallowed the bait and watched this anyway, but the Oscar nominations really sold it to me, and I feel distinctly cheated as a result.<br /><br />So it's a black comedy is it? Can anyone tell me where the humour is in Prizzi's Honor? It's certainly tasteless (the shooting in the head of a policeman's wife is but another supposedly comic interlude in this intended farce about mafia life) but with the exception of a joke about 'your favourite Mexican cigars' (which I imagine is an old joke for Americans who have been officially forbidden from buying anything Cuban for the last 50 years) I failed to spot anything of a comic nature - and I did try. There is a lot of Mafia clich\u00e9 but clich\u00e9 doesn't constitute humour in my book.<br /><br />Is it a romantic comedy of sorts? Never. The characters and their relationships are so completely incredible and shallow that they are on a par with Ben Afleck and Jennifer Lopez in Gigli.<br /><br />Is it a cleverly devised parody about the Mafia? Not in a million years. The plot is just pointlessly absurd rather than comically absurd, and it usually just has the feel of a really bad (and cheap) Mafia movie. It feels more like a homage than a parody.<br /><br />With one-dimensional characters and little in the way of humour written for them, the actors are left doing dodgy accents and pulling faces. Well it isn't enough; even when the face is being pulled by that master of the comic facial expression, Jack Nicholson (repleat with puffed up top lip ... now is that meant to be a parody of Brando's padded jowls in The Godfather?... Oh! Who cares?... all I know is, it isn't funny).<br /><br />Throw in some slow, plodding direction (this film drags on for 2 hours), some hopelessly daft and clich\u00e9d dialogue such as; \"You remember the Camora? Well we're far bigger, we'll track you down wherever you go\", and clich\u00e9d mannerisms and you'll be reaching for that fast forward button before you can say \"capiche?\". Prizzi's Honor is far from being Huston's \"masterpiece\" and is rather a very poor last work. It's definitely one work in the great director's canon that should be given a concrete overcoat and tossed into the Hudson River.",
+      "Terrible film made on a budget of about $9.99. Very obvious miniature sets used, poor acting and an awful storyline concerning aliens who use discarded meat from a butcher shop as fuel for their spaceship. The film contains some blood (not enough to disturb) and a character with an eggbeater replacing one of his hands. (Yes you read that correctly.)<br /><br />One saving grace was a song performed at the \"talent show\" (how's that for irony?) by a punk/new wave band that I think was called \"I'm A Heat Seeking Missile\". Other than that, this is not worth your time, not even on a \"so bad it's good\" level. Watch if you are into cheesy alien films, but anyone else should steer clear. <br /><br />Rating: 1 out of 10"
+    ],
+    "probs": {
+      "linear_probe": [
+        [
+          0.7662936449050903,
+          0.23370636999607086
+        ],
+        [
+          0.5926666259765625,
+          0.4073334336280823
+        ],
+        [
+          0.7248703241348267,
+          0.2751297354698181
+        ]
+      ],
+      "full": [
+        [
+          0.6297746300697327,
+          0.3702253997325897
+        ],
+        [
+          0.9235922694206238,
+          0.07640768587589264
+        ],
+        [
+          0.7745833992958069,
+          0.2254166156053543
+        ]
+      ]
+    }
+  }
+}
